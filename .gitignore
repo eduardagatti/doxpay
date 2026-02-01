@@ -1,0 +1,11 @@
+# Pastas pesadas (não subir)
+venv/
+node_modules/
+__pycache__/
+dist/
+.DS_Store
+
+# Arquivos de Senha (CRUCIAL: NÃO SUBIR)
+.env
+backend/.env
+frontend/.env
